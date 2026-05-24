@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youthflare 2026 - Reinforcing Youth Integrity</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
+        .hero-bg {
+            background: linear-gradient(rgba(234, 88, 12, 0.85), rgba(234, 88, 12, 0.85)), 
+                        url('hero-youthflare.jpg'); 
+            background-size: cover; background-position: center;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.4); box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+        .card-hover:hover { transform: translateY(-12px); transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[90%] md:w-auto">
+        <div class="glass-nav px-8 py-3 rounded-full flex justify-between items-center gap-10">
+            <div class="text-xl font-extrabold text-orange-600 tracking-tighter uppercase">
+                Youth<span class="text-orange-400">Flare</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 font-semibold text-sm">
+                <a href="#home" class="hover:text-orange-600 transition">Home</a>
+                <a href="#events" class="hover:text-orange-600 transition">Acara</a>
+                <a href="#register" class="bg-orange-500 text-white px-5 py-2 rounded-full hover:bg-orange-600 transition shadow-md">Daftar</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-40 pb-20 hero-bg min-h-[90vh] flex items-center text-white px-6">
+        <div class="container mx-auto text-center">
+            <span class="bg-white/20 px-4 py-1 rounded-full text-xs font-bold mb-6 inline-block uppercase tracking-widest text-white">OSIS SMA IHSANUL FIKRI</span>
+            <h1 class="text-4xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Reinforcing Youth Integrity, <br> <span class="text-yellow-300">Realize Indonesia's Golden Era</span>
+            </h1>
+            <p class="text-lg mb-10 opacity-90 max-w-2xl mx-auto leading-relaxed text-white">
+                Satu event, tiga keseruan. Bergabunglah dalam pergerakan pemuda terbesar tahun ini di Magelang!
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#events" class="bg-white text-orange-600 px-10 py-4 rounded-2xl font-bold hover:scale-105 transition shadow-2xl border-none">Lihat Agenda</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda Utama (Checklist Dirapikan) -->
+    <section id="events" class="py-28 px-6 bg-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-orange-600 font-bold tracking-widest uppercase text-sm">Pilih Jalurmu</h2>
+            <h3 class="text-4xl font-extrabold mt-2 text-gray-900 mb-16">Agenda Utama Youthflare</h3>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Fun Run Card -->
+                <div class="group relative bg-white rounded-[3rem] p-9 shadow-xl border border-gray-100 overflow-hidden card-hover text-center">
+                    <div class="w-16 h-16 bg-orange-50 rounded-2xl flex items-center justify-center text-3xl mb-6 mx-auto">🏃‍♂️</div>
+                    <span class="text-[10px] font-bold bg-orange-500 text-white px-3 py-1 rounded-full uppercase tracking-widest">UNTUK UMUM</span>
+                    <h4 class="text-2xl font-bold mt-4 mb-3 text-gray-800">Youthflare Run</h4>
+                    <p class="text-sm text-gray-600 mb-6 leading-relaxed">Fun run nasional yang mengajak generasi muda hidup sehat menuju Indonesia Emas 2045 di Desa Pabelan.</p>
+                    
+                    <!-- Checklist Rapi Tengah -->
+                    <ul class="text-sm text-gray-500 space-y-2 mb-4 mx-auto w-fit text-left">
+                        <li>✅ Jersey Eksklusif & Nomor BIB</li>
+                        <li>✅ Medali untuk Finisher</li>
+			            <li>✅ Hadiah Jutaan Rupiah</li>
+                    </ul>
+
+                    <div class="absolute inset-0 bg-orange-600 p-9 flex flex-col justify-center translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out text-white">
+                        <h4 class="text-xl font-bold mb-4 border-b border-white/30 pb-2 text-yellow-300">Detail Info</h4>
+			            <p class="text-sm leading-relaxed mb-4">Youthflare Run adalah fun run nasional yang mengajak generasi muda hidup sehat dan bergerak menuju Indonesia Emas 2045. Berlokasi di Desa Pabelan, acara ini memadukan semangat olahraga dan nilai integritas dalam suasana yang inklusif dan enerjik.</p>
+                        <p class="font-bold text-lg mt-4">📍 Lokasi: Desa Pabelan, Magelang</p>
+                        <p class="font-bold text-lg mt-4">🕒 Start: 06.00 WIB</p>
+                    </div>
+                </div>
+
+                <!-- Workshop Card -->
+                <div class="group relative bg-white rounded-[3rem] p-9 shadow-xl border border-gray-100 overflow-hidden card-hover text-center">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-3xl mb-6 mx-auto">🎓</div>
+                    <span class="text-[10px] font-bold bg-blue-500 text-white px-3 py-1 rounded-full uppercase tracking-widest">SMA / SMK</span>
+                    <h4 class="text-2xl font-bold mt-4 mb-3 text-gray-800">Youthflare Level Up</h4>
+                    <p class="text-sm text-gray-600 mb-6 leading-relaxed">Bangun karakter kritis dan kepemimpinan yang kuat untuk masa depan siswa se-Indonesia.</p>
+                    
+                    <!-- Checklist Rapi Tengah -->
+                    <ul class="text-sm text-gray-500 space-y-2 mb-4 mx-auto w-fit text-left">
+                        <li>✅ Sertifikat Nasional</li>
+                        <li>✅ Toolkit Lengkap & Souvenir</li>
+			            <li>✅ Lunch & Snack Box</li>
+                    </ul>
+
+                    <div class="absolute inset-0 bg-blue-600 p-9 flex flex-col justify-center translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out text-white">
+                        <h4 class="text-xl font-bold mb-4 border-b border-white/30 pb-2 text-blue-200">Detail Info</h4>
+                        <p class="text-sm leading-relaxed mb-4">Youthflare Level Up adalah workshop kepemimpinan untuk siswa SMA/SMK/MA sederajat se-Indonesia. Program ini membantu peserta membangun cara pikir kritis, karakter kuat, dan kesiapan berperan dalam Indonesia Emas 2045.</p>
+                        <p class="font-bold text-lg mt-4">👥 Kuota: 120 Orang</p>
+                    </div>
+                </div>
+
+                <!-- Competition Card -->
+                <div class="group relative bg-white rounded-[3rem] p-9 shadow-xl border border-gray-100 overflow-hidden card-hover text-center">
+                    <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-3xl mb-6 mx-auto">🏆</div>
+                    <span class="text-[10px] font-bold bg-green-500 text-white px-3 py-1 rounded-full uppercase tracking-widest">SMP / MTS</span>
+                    <h4 class="text-2xl font-bold mt-4 mb-3 text-gray-800">Youth Competition</h4>
+                    <p class="text-sm text-gray-600 mb-6 leading-relaxed text-center">Tunjukkan bakat terbaikmu! Ajang kompetisi sains dan seni bergengsi untuk siswa SMP/MTs sederajat se-Indonesia.</p>
+                    
+                    <!-- Checklist Rapi Tengah -->
+                    <ul class="text-sm text-gray-500 space-y-2 mb-4 mx-auto w-fit text-left">
+                        <li>✅ Total Hadiah Jutaan Rupiah</li>
+                        <li>✅ Piala Juara & Piagam</li>
+			            <li>✅ Sertifikat Peserta</li>
+                    </ul>
+
+                    <div class="absolute inset-0 bg-green-600 p-9 flex flex-col justify-center translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out text-white text-center">
+                        <h4 class="text-xl font-bold mb-4 border-b border-white/30 pb-2 text-green-200">Detail Info</h4>
+			            <p class="text-sm leading-relaxed font-bold text-white">Lomba</p>
+                        <p class="text-sm leading-relaxed mb-2 text-white text-center">🏆 Fotografi, Pidato, Olimpiade, Poster Digital</p>
+			            <a href="https://bit.ly/m/youthflarecompetition" target="_blank" class="mt-4 inline-block bg-white text-green-600 text-[10px] px-4 py-2 rounded-full font-bold uppercase tracking-widest">
+                            🔗 Juknis Lomba
+                        </a>
+                        <p class="font-bold text-lg mt-4 text-white">📅 TM: Juli 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="py-24 px-6 bg-orange-600">
+        <div class="container mx-auto max-w-5xl bg-white rounded-[3rem] shadow-2xl overflow-hidden flex flex-col md:flex-row border-4 border-white/20 text-white">
+            <div class="md:w-1/3 bg-orange-500 p-10 text-white flex flex-col justify-start">
+                <h2 class="text-3xl font-bold mb-6 italic">Daftar Sekarang!</h2>
+                <div class="space-y-6 text-sm text-white">
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/20">
+                        <p class="font-bold text-orange-200 text-[10px] uppercase mb-1">Run & Workshop</p>
+                        <p class="font-mono font-bold">1850010557848</p>
+                        <p class="text-[10px] opacity-80 uppercase text-white">Mandiri a.n. Almer Tazaka Wibisono</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/20">
+                        <p class="font-bold text-orange-200 text-[10px] uppercase mb-1">Youth Competition</p>
+                        <p class="font-mono font-bold">699701011852534</p>
+                        <p class="text-[10px] opacity-80 uppercase text-white">BRI a.n. Rahmatika Khoirunnisa</p>
+                  	</div>
+                 	<div class="space-y-2 opacity-90 pt-4 border-t border-white/10 text-white">
+                        <p class="flex items-center gap-2">📍 <span class="text-[11px] text-white">SMA Ihsanul Fikri Mungkid, Magelang</span></p>
+                        <p class="flex items-center gap-2">📅 <span class="text-[11px] text-white">25-26 Juli 2026</span></p>
+                        <p class="flex items-center gap-2">📞 <span class="text-[11px] text-white font-bold">0851-1780-6095</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:w-2/3 p-10 bg-gray-50/50 text-gray-800">
+                <form id="form_youthflare" action="" method="POST" target="hidden_iframe" onsubmit="handleFormSubmit();" class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="space-y-1">
+                            <label class="text-[10px] font-bold text-gray-400 ml-2 uppercase">Nama Lengkap</label>
+                            <input type="text" id="field_nama" required class="w-full px-5 py-3 rounded-2xl bg-white border border-gray-100 focus:ring-2 focus:ring-orange-500 outline-none transition text-gray-800">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-[10px] font-bold text-gray-400 ml-2 uppercase">Pilih Acara</label>
+                            <select id="field_kategori" onchange="toggleLomba()" required class="w-full px-5 py-3 rounded-2xl bg-white border border-gray-100 focus:ring-2 focus:ring-orange-500 outline-none transition text-sm text-gray-800">
+                                <option value="">Pilih Event</option>
+                                <option value="Fun Run 6K (Umum)">Fun Run 6K (Umum)</option>
+                                <option value="Workshop Pelajar Nasional (SMA/SMK)">Workshop Pelajar Nasional (SMA/SMK)</option>
+                                <option value="Youth Competition (SMP/MTs)">Youth Competition (SMP/MTs)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- DROP DOWN UKURAN -->
+                    <div id="container_ukuran" class="hidden space-y-1 text-gray-800">
+                        <label class="text-[10px] font-bold text-orange-500 ml-2 uppercase">Ukuran Baju (Jersey)</label>
+                        <select id="field_ukuran" class="w-full px-5 py-3 rounded-2xl bg-orange-50 border border-orange-200 outline-none transition text-sm font-semibold">
+                            <option value="-">Pilih Ukuran</option>
+                            <option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option>
+                        </select>
+                    </div>
+
+                    <!-- Input Khusus Kompetisi -->
+                    <div id="container_khusus_lomba" class="hidden grid md:grid-cols-2 gap-4 text-gray-800">
+                        <div class="space-y-1">
+                            <label class="text-[10px] font-bold text-green-600 ml-2 uppercase">Cabang Lomba</label>
+                            <select id="field_cabang" class="w-full px-5 py-3 rounded-2xl bg-green-50 border border-green-100 outline-none transition text-sm font-semibold text-gray-800">
+                                <option value="-">Pilih Cabang</option>
+                                <option value="Fotografi">Fotografi</option><option value="Pidato">Pidato</option><option value="Olimpiade">Olimpiade</option><option value="Poster Digital">Poster Digital</option>
+                            </select>
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-[10px] font-bold text-green-600 ml-2 uppercase text-gray-800">Kelas</label>
+                            <input type="text" id="field_kelas" placeholder="Contoh: 7 / 8" class="w-full px-5 py-3 rounded-2xl bg-green-50 border border-green-100 outline-none transition text-gray-800">
+                        </div>
+                    </div>
+
+                    <div class="space-y-1">
+                        <label class="text-[10px] font-bold text-gray-400 ml-2 uppercase text-gray-700">Asal Sekolah / Instansi</label>
+                        <input type="text" id="field_instansi" required class="w-full px-5 py-3 rounded-2xl bg-white border border-gray-100 focus:ring-2 focus:ring-orange-500 outline-none transition text-gray-800">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[10px] font-bold text-gray-400 ml-2 uppercase text-gray-700">Nomor WhatsApp</label>
+                        <input type="tel" id="field_wa" required placeholder="08..." class="w-full px-5 py-3 rounded-2xl bg-white border border-gray-100 focus:ring-2 focus:ring-orange-500 outline-none transition text-gray-800">
+                    </div>
+                    <button id="btn_submit" type="submit" class="w-full bg-orange-600 text-white font-bold py-5 rounded-2xl hover:bg-orange-700 transition shadow-xl mt-6 uppercase tracking-[0.2em] text-sm">Konfirmasi Pendaftaran</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {}"></iframe>
+
+    <footer class="py-14 bg-white text-center border-t border-gray-100 text-center">
+        <div class="text-2xl font-extrabold text-orange-600 mb-2 uppercase tracking-tighter text-center">Youth<span class="text-orange-400">Flare</span></div>
+	    <p class="text-gray-400 text-[10px] uppercase tracking-[0.4em] font-bold mb-4 px-4 leading-relaxed italic text-center">Reinforcing Youth Integrity, Realize Indonesia's Golden Era</p>
+        <p class="text-gray-500 text-[10px] text-center">&copy; 2026 Youthflare Event. All Rights Reserved.</p>
+    </footer>
+
+    <script type="text/javascript">
+        var submitted = false;
+
+        function toggleLomba() {
+            const kategori = document.getElementById('field_kategori').value;
+            const containerLomba = document.getElementById('container_khusus_lomba');
+            const containerUkuran = document.getElementById('container_ukuran');
+            
+            containerLomba.classList.add('hidden');
+            containerUkuran.classList.add('hidden');
+
+            if (kategori === "Youth Competition (SMP/MTs)") {
+                containerLomba.classList.remove('hidden');
+            } else if (kategori === "Fun Run 6K (Umum)") {
+                containerUkuran.classList.remove('hidden');
+            }
+        }
+
+        function handleFormSubmit() {
+            const form = document.getElementById('form_youthflare');
+            const btn = document.getElementById('btn_submit');
+            const kat = document.getElementById('field_kategori').value;
+            
+            const nama = document.getElementById('field_nama');
+            const instansi = document.getElementById('field_instansi');
+            const wa = document.getElementById('field_wa');
+            const kategori = document.getElementById('field_kategori');
+            const cabang = document.getElementById('field_cabang');
+            const kelas = document.getElementById('field_kelas');
+            const ukuran = document.getElementById('field_ukuran');
+
+            submitted = true;
+            btn.disabled = true;
+            btn.innerText = "MENGIRIM...";
+
+            if (kat === "Youth Competition (SMP/MTs)") {
+                form.action = "https://docs.google.com/forms/d/e/1FAIpQLSdpsUTKcajBseXGk3IhGvLvKJrAaFy8PrO_kftNIJTRTWIbiA/formResponse";
+                nama.name = "entry.2092238618";
+                kategori.name = "entry.1556369182";
+                instansi.name = "entry.479301265";
+                wa.name = "entry.1753222212";
+                kelas.name = "entry.579520347";
+                cabang.name = "entry.588393791";
+                ukuran.removeAttribute('name');
+
+                setTimeout(() => {
+                    alert('Data Terkirim! Menuju Admin Lomba');
+                    window.location.href = `https://wa.me/6285799914496?text=Halo Panitia Lomba! Saya sudah mendaftar melalui website.%0ANama: ${nama.value}%0ALomba: ${cabang.value}`;
+                }, 2000);
+
+            } else if (kat === "Fun Run 6K (Umum)") {
+                form.action = "https://docs.google.com/forms/d/e/1FAIpQLSdTLZOe21Td-YsHyGuafmuuGo6pKfzuYxj53hHSLC1cSuVJ3Q/formResponse";
+                nama.name = "entry.891640632";
+                kategori.name = "entry.710117670";
+                instansi.name = "entry.1907966276";
+                wa.name = "entry.479322149";
+                ukuran.name = "entry.87680367";
+                kelas.removeAttribute('name');
+                cabang.removeAttribute('name');
+
+                setTimeout(() => {
+                    alert('Data Terkirim! Menuju Admin 1');
+                    window.location.href = `https://wa.me/6285117806095?text=Halo Admin! Saya sudah mendaftar melalui website.%0ANama: ${nama.value}%0AAcara: ${kat}%0AUkuran: ${ukuran.value}`;
+                }, 2000);
+
+            } else {
+                form.action = "https://docs.google.com/forms/d/e/1FAIpQLSdIsQsrKSUpCE2c_xaLG_Zw5PHwfVOO-JiwEfn4EkdfKveaPQ/formResponse";
+                nama.name = "entry.322911140";
+                kategori.name = "entry.1164795961";
+                instansi.name = "entry.198265151";
+                wa.name = "entry.40975290";
+                ukuran.removeAttribute('name');
+                kelas.removeAttribute('name');
+                cabang.removeAttribute('name');
+
+                setTimeout(() => {
+                    alert('Data Terkirim! Menuju Admin 1');
+                    window.location.href = `https://wa.me/6285117806095?text=Halo Admin! Saya sudah mendaftar melalui website.%0ANama: ${nama.value}%0AAcara: ${kat}`;
+                }, 2000);
+            }
+        }
+    </script>
+
+</body>
+</html>
